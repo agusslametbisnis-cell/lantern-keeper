@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Keeper — a point and click tale</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="tooltip" class="hidden"></div>
+    <div id="storm"><span id="storm-label">Storm in</span> <span id="storm-time">5:00</span></div>
+    <div id="dialogue">
+      <div id="speaker">Maro, the keeper</div>
+      <div id="line">Click the old lantern, the chest, or the rug — and talk to me.</div>
+    </div>
+    <div id="inventory">
+      <div class="inv-title">Satchel</div>
+      <div id="slots"></div>
+      <div id="hint">Click an object to pick it up, then click a hotspot to use it.</div>
+    </div>
+    <div id="ending" class="hidden">
+      <div id="ending-title"></div>
+      <div id="ending-text"></div>
+      <button id="again">Play again</button>
+    </div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
